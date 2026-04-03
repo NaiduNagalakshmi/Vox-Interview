@@ -147,7 +147,7 @@ export default function VoiceInterviewPage() {
           <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl mb-5 shadow-card-md" style={{ background: 'var(--bg-card)' }}>
             <div className="w-8 h-8 border-2 rounded-full animate-spin" style={{ borderColor: 'var(--border)', borderTopColor: '#6366f1' }} />
           </div>
-          <p className="font-semibold" style={{ color: 'var(--text-primary)' }}>Connecting to PrepGenie…</p>
+          <p className="font-semibold" style={{ color: 'var(--text-primary)' }}>Connecting to Vox Interview Ai…</p>
           <p className="text-sm mt-1" style={{ color: 'var(--text-tertiary)' }}>Setting up your interview session</p>
         </div>
       </div>
@@ -186,7 +186,7 @@ export default function VoiceInterviewPage() {
                   <path strokeLinecap="round" strokeLinejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
                 </svg>
               </div>
-              <span className="font-bold text-sm" style={{ color: 'var(--text-primary)' }}>PrepGenie</span>
+              <span className="font-bold text-sm" style={{ color: 'var(--text-primary)' }}>Vox interview Ai</span>
             </div>
 
             <div className="flex items-center gap-3">
@@ -235,7 +235,7 @@ export default function VoiceInterviewPage() {
                         </svg>
                       </div>
                       <div className="flex-1">
-                        <p className="text-[11px] font-semibold mb-1.5 uppercase tracking-wider text-brand-400">PrepGenie AI</p>
+                        <p className="text-[11px] font-semibold mb-1.5 uppercase tracking-wider text-brand-400">Vox Interview Ai</p>
                         <p className="text-sm leading-relaxed" style={{ color: 'var(--text-primary)' }}>{aiText}</p>
                       </div>
                     </div>

@@ -110,7 +110,7 @@ export const processAudioChunk = async (audioData: string): Promise<string> => {
   }
 };
 
-// Convert text to speech
+// Convert text to speech(TTS)
 export const textToSpeech = async (text: string): Promise<Buffer> => {
   const timestamp = new Date().toISOString();
   
